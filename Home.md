@@ -22,10 +22,6 @@ Currently has support for:
 - `pip install powermon` (minimal install)
 - `pip install powermon[api]` (install web api )
 
-
-## Documentation ##
-[See the wiki for documentation](https://github.com/jblance/powermon/wiki)
-
 ## Support ##
 If you want to tip me for this work, you can now buy me a coffee
 
