@@ -5,7 +5,7 @@ __on a fresh raspbian lite install__
 * allow current user to run containers `sudo usermod -aG docker [user_name]`
 
 # Run powermon in docker (using docker hub image)
-- assuming docker is install (otherwise see next section)
+- assuming docker is installed (otherwise see previous section)
 - pull image
 `$ docker pull jblance/powermon`
 ```
