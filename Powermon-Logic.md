@@ -111,8 +111,8 @@ classDiagram
 - `Result` sets readings with
   - ```python
       @readings.setter
-        def readings(self, responses):
-          self._readings = self.decode_responses(responses=responses)
+      def readings(self, responses):
+        self._readings = self.decode_responses(responses=responses)
 - `Result.decode_responses()` uses the `ResultType` to decode the responses into a list of `Readings`
 - `Device.run()` then loops through the outputs and runs process on each:
   - `output.process(Command, Result, mqtt_broker, device_info)`
